@@ -21,7 +21,7 @@ The scanned part shows **draft angles** and an inherent **flash line**, both art
 | Ultimate tensile strength | ~310 MPa |
 | Young's Modulus, E | ~71 GPa |
 | Poisson's ratio, ν | 0.33 |
-| Density, ρ | ~2700 kg/m³ |
+| Density, ρ | ~2700–2800 kg/m³ |
 | Elongation at break | 1–3% |
 
 > **Limitation.** The studies reproduced below were solved using SolidWorks' default *6061 Alloy* elastic properties (E = 68.9 GPa, ν = 0.33), and re-solving with ADC12 assigned remains outstanding. The consequences are limited and specific:
@@ -29,7 +29,7 @@ The scanned part shows **draft angles** and an inherent **flash line**, both art
 > - **Yield strength is not an input to a linear static solve**, so it affects none of the results — only the factor of safety computed from them.
 > - **Stress is unaffected.** In a force-controlled linear static analysis the stress field is set by geometry and applied loading, not by Young's modulus, and ADC12 shares the same Poisson's ratio (0.33). The stress values shown are those an ADC12 solve would also produce.
 > - **Displacement scales inversely with E.** The values shown correspond to E = 68.9 GPa; at ADC12's ~71 GPa they would be about 3% lower (1.127 mm → ~1.09 mm, 0.650 mm → ~0.63 mm). The percentage change between the two designs is unaffected, since both scale by the same factor.
-> - **Mass is unaffected**, as both alloys have a density of ~2700 kg/m³.
+> - **Mass is approximate.** The quoted masses were computed at 6061's density of 2700 kg/m³. ADC12 is denser — sources give 2700–2800 kg/m³ depending on copper content — so the true masses may be up to ~4% higher. The 4.19% difference between the two designs is unaffected, as both scale by the same factor.
 >
 > Factors of safety quoted throughout are computed separately against ADC12's 150 MPa yield strength.
 >
